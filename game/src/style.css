@@ -1,0 +1,30 @@
+/* The Clockmaker's Last Hour — page frame.
+   The whole room is painted on one 1280x720 canvas; this sheet only
+   centres it on a dark page and keeps it crisp at any window size. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0a0e1a; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #cdbfa3;
+}
+#stage { width: min(1280px, 100vw); padding: 10px; }
+canvas#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .65), 0 0 0 1px #2c3350;
+  background: #141a2e;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+#fallback { text-align: center; font-size: 14px; opacity: .75; margin: 10px 0 0; }
+kbd {
+  border: 1px solid #4a5170; border-bottom-width: 2px; border-radius: 4px;
+  padding: 0 5px; font-family: inherit; background: #1b2138;
+}
